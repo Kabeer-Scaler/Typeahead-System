@@ -1,0 +1,14 @@
+backend/.m2/
+backend/target/
+backend/data/*.db
+backend/data/*.db-*
+backend.zip
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+.DS_Store
+backend/runtime/
+
+*.log
+
+.vscode/
